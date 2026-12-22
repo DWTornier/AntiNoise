@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller 构建产物（本地 dist/AntiNoise/AntiNoise.exe 可直接运行）
+build/
+dist/
+*.spec.bak
+
+# 运行期数据（%APPDATA%/AntiNoise）
+*.log
+config.json.bak
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
